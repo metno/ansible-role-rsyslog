@@ -8,6 +8,7 @@ Important! Sends logs unencrypted to remote syslog server.
 Version
 -------
 
+* `4.0.1` --- Added support for ansible 2.22
 * `4.0.0` --- Added support for Ubuntu 26.04
 * `3.2.1` --- Updated molecule test setup
 * `3.2.0` --- Added support for RHEL10. The role now supports os_family = redhat.
